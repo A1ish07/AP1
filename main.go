@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"os"
 
+	"github.com/A1ish07/assignment1/company"
 	"github.com/A1ish07/assignment1/library"
 	"github.com/A1ish07/assignment1/shapes"
 )
@@ -25,7 +26,9 @@ func main() {
 			library.Run(lib, scanner)
 		case "2":
 			shapes.Run()
-		case "3", "4":
+		case "3":
+			company.Run()
+		case "4":
 			fmt.Println("not ready")
 		case "0":
 			return
