@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"os"
 
+	"github.com/A1ish07/assignment1/bank"
 	"github.com/A1ish07/assignment1/company"
 	"github.com/A1ish07/assignment1/library"
 	"github.com/A1ish07/assignment1/shapes"
@@ -13,6 +14,7 @@ import (
 func main() {
 	scanner := bufio.NewScanner(os.Stdin)
 	lib := library.NewLibrary()
+	acc := bank.NewBankAccount("KZ001", "Alish")
 
 	for {
 		fmt.Println("1. Library  2. Shapes  3. Company  4. Bank  0. Exit")
@@ -29,7 +31,7 @@ func main() {
 		case "3":
 			company.Run()
 		case "4":
-			fmt.Println("not ready")
+			bank.Run(acc, scanner)
 		case "0":
 			return
 		default:
